@@ -1,4 +1,10 @@
+<p align="center">
+  <a href="https://www.chromasurf.com/open-source"><img src="assets/nerves_container-icon.svg" width="112" height="112" alt="nerves_container"></a>
+</p>
+
 # nerves_container
+
+Project site: [chromasurf.com/open-source](https://www.chromasurf.com/open-source)
 
 > [!NOTE]
 > **Built into Nerves since v1.15.0.** As of
